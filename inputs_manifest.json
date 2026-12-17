@@ -1,0 +1,299 @@
+{
+  "inputs": [
+    {
+      "bytes": 2210,
+      "path": "data/archive/acc.csv",
+      "sha256": "0917a79875536d44672116c9764dc4b7154a1df657e059c3b00998dca08b51f0"
+    },
+    {
+      "bytes": 2576,
+      "path": "data/archive/all_source_astrometry.csv",
+      "sha256": "ff07c6d0a46180aa0a51f973f751005b1c3f495c2d503c7752c3c1fc5c45b8eb"
+    },
+    {
+      "bytes": 202,
+      "path": "data/archive/allwise_p3as_psd.csv",
+      "sha256": "800086d85bc9700cec7b2f2be907622a35987e5e4eab9ef9b085a170bffa4c93"
+    },
+    {
+      "bytes": 3981,
+      "path": "data/archive/dr3.csv",
+      "sha256": "4079a0441f7f01cc1d1903e0095b5997a4f07c75130d79b9fbc6d84f74872bde"
+    },
+    {
+      "bytes": 141,
+      "path": "data/archive/fp_psc.csv",
+      "sha256": "7c6c14c3406bad9ea3a4e164e029b363444ea3e57d06abd71b2afcc44bff676b"
+    },
+    {
+      "bytes": 89,
+      "path": "data/archive/gaia_exoplanet_candidates.csv",
+      "sha256": "b69c818d2bdd584f952eea0afe1ac82e074954242c75f6529230ad8872fc9286"
+    },
+    {
+      "bytes": 2027,
+      "path": "data/archive/nss_two_body_orbit.csv",
+      "sha256": "bfa985df5c5ef24e0649f7894a885022a9fbd2d982307df31c96a2fbab669a4b"
+    },
+    {
+      "bytes": 198,
+      "path": "data/archive/simbad.csv",
+      "sha256": "a13f110b41cdecfe1cddf5b8beac341f3679c305c58f7cdb3ad7df3a6a282049"
+    },
+    {
+      "bytes": 7746,
+      "path": "data/archive/skydex_heads.csv",
+      "sha256": "869181ad51c0bfa119d4412d737713b48e5618f58be9598ea750f9221d43495e"
+    },
+    {
+      "bytes": 4496,
+      "path": "data/archive/skydex_main_delta.csv",
+      "sha256": "c9cf7d6764bc37e1e13d3a1dac7793a4461116fdcd78d0d691d68327532d96cd"
+    },
+    {
+      "bytes": 3040,
+      "path": "data/archive/source_dr4.csv",
+      "sha256": "d3688d240f541398be25de313e37bf26784e2b7ab10c8242dcb4a613148c384b"
+    },
+    {
+      "bytes": 1761,
+      "path": "data/exofop_keck_nirc2_kcont_contrast.tbl",
+      "sha256": "d5c5ef6a47b4da4d1688cd73f136c90c9d25670fec9ec67add0611a75947807f"
+    },
+    {
+      "bytes": 996,
+      "path": "data/fforest_table_excerpt.tex",
+      "sha256": "c774ea493ba20da94dee9d5407e74822a0eca3e5d01ba3139c0718d8d4192d68"
+    },
+    {
+      "bytes": 189978,
+      "path": "data/gaia_dr4_epoch_astrometry_hd209458_cal.csv",
+      "sha256": "a022f1f6b4ebb1c400340165e38489515361f9aff3b6142fbceafdbe3ac8cdec"
+    },
+    {
+      "bytes": 195633,
+      "path": "data/gaia_dr4_epoch_astrometry_toi1408.csv",
+      "sha256": "fa6cfb9817c5095623157f271a5f90079e91a0cbd50a633ea9b5b5bb80239154"
+    },
+    {
+      "bytes": 12621,
+      "path": "data/gaia_dr4_epoch_rvs_toi1408.csv",
+      "sha256": "519ce7026a3cd694cc0149a1e3a05962ac6890bda5ac7f8b1f049b4e912fe88c"
+    },
+    {
+      "bytes": 3393,
+      "path": "data/gaia_dr4_source_hd209458_cal.csv",
+      "sha256": "4304911afd57a96ac60afb2475ca784e642981744936c881a9de7ffadacd1722"
+    },
+    {
+      "bytes": 626,
+      "path": "data/galazutdinov2023_fforest.csv",
+      "sha256": "fee93aee5cdbeb79d961ad8a911289f6e903234724fda8bef0ee9022a3f663b3"
+    },
+    {
+      "bytes": 24847,
+      "path": "data/korth2024_toi1408_rvs.mrt",
+      "sha256": "2d00cd620eeaf23ca055099d91714e868aae3494dc36122da3a5a38df57ad210"
+    },
+    {
+      "bytes": 2397,
+      "path": "data/mamajek_dwarfs.csv",
+      "sha256": "b9f9778792a28171ce23470e53605a7338cdbaa6614272929511b9e0e8199c54"
+    },
+    {
+      "bytes": 3657,
+      "path": "data/null_controls_catalog.csv",
+      "sha256": "0e05e603ed6c22fa83dca3384c7ef483d13b4e248a52d0586af2bda0a2ff72ab"
+    },
+    {
+      "bytes": 187732,
+      "path": "data/null_controls_iad/iad_2271484748315576704.csv",
+      "sha256": "730a85f4128a93b823362b1dc92664207de8309132bfc58e1a83e811f500f7d9"
+    },
+    {
+      "bytes": 157119,
+      "path": "data/null_controls_iad/iad_2271718154018913664.csv",
+      "sha256": "d57a4a023c5ebb1867baddf113db4399e6e36a3d7cf7edaf25928f0828243f96"
+    },
+    {
+      "bytes": 185225,
+      "path": "data/null_controls_iad/iad_2273192191090301312.csv",
+      "sha256": "5ac986896e6c1e27d415134f1a372e5656208d188baa022604a9aa9fc94d4247"
+    },
+    {
+      "bytes": 176794,
+      "path": "data/null_controls_iad/iad_2273277025284701184.csv",
+      "sha256": "cc5c851825d46fd06cb74890c59e0c364b982b8d0ae993e93c2188a2a9db60e0"
+    },
+    {
+      "bytes": 175716,
+      "path": "data/null_controls_iad/iad_2273317771637019264.csv",
+      "sha256": "6e4b75e4cfb1afddeaa1ff3cc45099da039554dc3ea6b7ece612b82e386814ee"
+    },
+    {
+      "bytes": 174924,
+      "path": "data/null_controls_iad/iad_2273407867167633536.csv",
+      "sha256": "0f7a408945cc7b80c0aa62ed83b4860fb3f1232616fb1072b578e713a8016976"
+    },
+    {
+      "bytes": 177165,
+      "path": "data/null_controls_iad/iad_2273413845762235776.csv",
+      "sha256": "b235c48458dec6f097c67b9ea31235a568fe9622807c03b35407ff724463ce16"
+    },
+    {
+      "bytes": 201120,
+      "path": "data/null_controls_iad/iad_2273845026119227520.csv",
+      "sha256": "59f78fe64c104f7951784ad41f100420f204e56238ac29e47bf4684ecefe3a99"
+    },
+    {
+      "bytes": 191541,
+      "path": "data/null_controls_iad/iad_2274122824603736320.csv",
+      "sha256": "099c15016edaa5b54637387d51bcf952310bd782bd7e034a86954aa13113e6b4"
+    },
+    {
+      "bytes": 169289,
+      "path": "data/null_controls_iad/iad_2274592281709287936.csv",
+      "sha256": "dd4896e8f30e7f4b30aeeb3d3e9ddbef1b5e83b143e7b53170d87c8a6df055a7"
+    },
+    {
+      "bytes": 161005,
+      "path": "data/null_controls_iad/iad_2274794248251280000.csv",
+      "sha256": "cc20731455e2ce7fc5529f9b3e89c97288eb51aefab519abff00dd29020eb548"
+    },
+    {
+      "bytes": 186783,
+      "path": "data/null_controls_iad/iad_2275203197857731584.csv",
+      "sha256": "d79b5083a0ce71169e7a704a2003c0fcdd064f1526f9ca0a1f7460b51d42d370"
+    },
+    {
+      "bytes": 189324,
+      "path": "data/null_controls_iad/iad_2275235702170159488.csv",
+      "sha256": "d43075473fdc61f5cf410d6fd69db2f2a3f8558ce5d22ceea29c2642b3e27cbb"
+    },
+    {
+      "bytes": 183104,
+      "path": "data/null_controls_iad/iad_2276105622025688832.csv",
+      "sha256": "3d5459a136345a64cf49d086ab368ce93c710b5025d050c4e9861f328a5c92f0"
+    },
+    {
+      "bytes": 193141,
+      "path": "data/null_controls_iad/iad_2276168324252199424.csv",
+      "sha256": "b903b858e0e3fbb3a4752747f5991aa4cb5b8fce56ec2d75baa885cc460e7142"
+    },
+    {
+      "bytes": 175478,
+      "path": "data/null_controls_iad/iad_2277084698473666688.csv",
+      "sha256": "1d649c1508434bf996a47d7da412fb1c8f3b85406bd106d9abb8498c40e5d31b"
+    },
+    {
+      "bytes": 150,
+      "path": "data/toi1408_dr4_neighbors_15as.csv",
+      "sha256": "e764a9b312738ef10efbc19d55475c5cbcd4ea528e4051bcbbfe636f24197cf3"
+    },
+    {
+      "bytes": 3188,
+      "path": "data/toi1408_multirelease_gaia.json",
+      "sha256": "439c4b2284f4a04c37fb8379b340abc31a62c10f30ac6842f3a5062557111083"
+    },
+    {
+      "bytes": 594,
+      "path": "data/toi1408_sed_2mass_wise.json",
+      "sha256": "ce55714e84914237b7de5fc3fe1b633dc36a11a7cf4db7dd33cabbff9aa6800d"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20191206.fits",
+      "sha256": "429c54960e8b99e0dd0b1b4e73754770ef333d04704c7acc24d732de0f15afce"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20191213.fits",
+      "sha256": "0ec4972621c0062c596f87aea384f434241b6a40adb384766313baa1f3906c57"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20210615.fits",
+      "sha256": "5ea8bb97b01a54a85ce7ce5f9003d079ef8c985a6b13d5c8ef071637242e7870"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20211202.fits",
+      "sha256": "751122559fd32acdec8242813c2c5c6106851251b217d49a295cc7166393c1f5"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20211207.fits",
+      "sha256": "055032dc1ce10681194dcb61feaa3238afba414d679a336a5d046703199b39ea"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20211208.fits",
+      "sha256": "d91b505fda50139c3509ceb93489a4efc21781cfe4cc72a2e5da93ad69dbea07"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20211209.fits",
+      "sha256": "3544d7fe830e00540a03b4a9e89cf4b306a33251a82393d41c4ea3cf8beeafde"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20211212.fits",
+      "sha256": "119a334a8c9864e831f3c6e46abb15f087b6ac8e9526013cc5e941336c24bd8d"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20211214.fits",
+      "sha256": "8261c8ec854bfc0c07cd2206e1bb6f263b0f572d4d36a2ccf8353739cda9e701"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20211216.fits",
+      "sha256": "ab47df850b77e44bf2b8dc2ca91eeef079d8c926d6a3c4b28c7ca907dbb9d87f"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20211218.fits",
+      "sha256": "be0e4aaf2e822a8c394fbddd40826f161405785e389e0d540359246464a0598a"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20211219.fits",
+      "sha256": "eb0c9504d0c0d7ba4dd3828aced7ae8ae3c3d29b09ca1f8c5f854e97747b5e7a"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20211220.fits",
+      "sha256": "c477503a9c2568d1bbe103759c7564e0cbcef307a782c52d291fe1b845d0c5e2"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20240614.fits",
+      "sha256": "8af62476710d617bd85a1e237493075de073f0a9932925f020f2a2780395af13"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20240615.fits",
+      "sha256": "a962366dd6de3edb880fad06268ae99221c76d7516af8f3fa43e3b771db21ec0"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20240616.fits",
+      "sha256": "a9997561dc54fe9c75e9b644f5c38a577edde7933c2c3d2a3eb94ae75f007e2c"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20240617.fits",
+      "sha256": "0ea4757702e05f1c5d5baed13aa496f9d493bcc61ffe109811dbecf443573e84"
+    },
+    {
+      "bytes": 495360,
+      "path": "data/tres/TIC0364186197S-ab20240618.fits",
+      "sha256": "15f901940494941ff4637a22d4ec4af87b81cf0d5d34b02483619a020a18a116"
+    },
+    {
+      "bytes": 3434,
+      "path": "data/tres_files.csv",
+      "sha256": "ff32ebae2d7eecdde9c72b10024ef03f9b8fbd6611043b62a66225c46eb2ed5b"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "2MASS": {
+    "designation": "20540263+7234498",
+    "ra": 313.510986,
+    "dec": 72.580505,
+    "j_m": 8.365,
+    "j_cmsig": 0.007,
+    "h_m": 8.141,
+    "h_cmsig": 0.029,
+    "k_m": 8.078,
+    "k_cmsig": 0.018,
+    "ph_qual": "AAA"
+  },
+  "AllWISE": {
+    "designation": "J205402.65+723450.2",
+    "ra": 313.5110513,
+    "dec": 72.5806145,
+    "w1mpro": 8.026,
+    "w1sigmpro": 0.023,
+    "w2mpro": 8.07,
+    "w2sigmpro": 0.02,
+    "w3mpro": 8.052,
+    "w3sigmpro": 0.018,
+    "w4mpro": 8.042,
+    "w4sigmpro": 0.094,
+    "cc_flags": 0,
+    "ext_flg": 0
+  }
+}
